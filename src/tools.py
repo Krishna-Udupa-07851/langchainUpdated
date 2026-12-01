@@ -18,10 +18,11 @@ def lookup_order(order_id: str) -> str:
 
 from langchain.messages import HumanMessage, SystemMessage
 from langchain.chat_models import init_chat_model
+from constants import GROQ_MODEL
 from dotenv import load_dotenv
 load_dotenv()
 
-model = init_chat_model("groq:openai/gpt-oss-120b", temperature=0).bind_tools([lookup_order])  # uses your GROQ_API_KEY
+model = init_chat_model(GROQ_MODEL, temperature=0).bind_tools([lookup_order])  # uses your GROQ_API_KEY
 system = SystemMessage("You are the support assistant for a small online shop. Answer in one or two short sentences, using only what the tools returned.")
 question = HumanMessage("Where is my order A17?")
 

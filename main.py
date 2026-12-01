@@ -4,7 +4,7 @@ load_dotenv()
 
 from langchain.chat_models import init_chat_model
 from langchain.messages import SystemMessage, HumanMessage
-from constants import GROQ_MODEL
+from src.constants import GROQ_MODEL
 
 model = init_chat_model(GROQ_MODEL)
 
