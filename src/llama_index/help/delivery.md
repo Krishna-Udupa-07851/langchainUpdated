@@ -7,3 +7,8 @@ Express delivery arrives the next working day if you order before 2pm. It costs 
 We deliver to the mainland only. Parcels to islands take 2 extra working days.
 
 If a parcel has not arrived after 10 working days, contact us and we will send a replacement.
+Orders placed on a Sunday are sent on Monday.
+
+Orders placed on a Sunday are sent on Monday.
+
+Orders placed on a Sunday are sent on Monday.
