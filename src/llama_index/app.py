@@ -29,13 +29,13 @@ def only_name(path):
         }
 
 folders = SimpleDirectoryReader("src/llama_index/help", file_metadata=only_name, required_exts=[".md"]).load_data()
-nodes = SentenceSplitter(chunk_size=400, chunk_overlap=0).get_nodes_from_documents(folders)
+nodes = SentenceSplitter(chunk_size=80, chunk_overlap=0).get_nodes_from_documents(folders)
 
 index = VectorStoreIndex.from_documents(nodes)
 
-retriever = index.as_retriever(similarity_top_k=3)
+# retriever = index.as_retriever(similarity_top_k=3)
 
-results = retriever.retrieve("When will my express order arrive?")
-for result in results:
-    snippet = " ".join(result.get_content().split())[:60]
-    print(f"{result.score:.3f}", result.metadata["file_name"], "|", snippet)
+# results = retriever.retrieve("When will my express order arrive?")
+# for result in results:
+#     snippet = " ".join(result.get_content().split())[:60]
+#     print(f"{result.score:.3f}", result.metadata["file_name"], "|", snippet)
