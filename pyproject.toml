@@ -15,6 +15,8 @@ dependencies = [
     "langchain-google-genai==4.4.0",
     "langchain-groq>=1.2.1",
     "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "langsmith>=0.16.2",
     "llama-index-core==0.14.25",
     "llama-index-embeddings-huggingface==0.8.0",
     "llama-index-retrievers-bm25==0.8.0",
