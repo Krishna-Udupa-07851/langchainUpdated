@@ -1,5 +1,4 @@
 langchain
-langchain-community
 langchain-openai
 langchain-groq
 langchain-chroma
@@ -11,3 +10,6 @@ llama-index-embeddings-huggingface==0.8.0
 llama-index-retrievers-bm25==0.8.0
 langgraph
 langsmith
+ragas==0.4.3
+langchain-community<0.4
+google-genai==2.25.0
