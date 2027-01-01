@@ -1,18 +1,10 @@
-from dotenv import load_dotenv
-load_dotenv()
+from technest import answer, retrieve
 
-import os
+# retrived = retrieve("Do you ship to Canada?", top_k=5)
+# print(f"Retrived: {retrived}")
 
-from google import genai
-from openai import OpenAI
-
-groq = OpenAI(api_key=os.environ["GROQ_API_KEY"], base_url="https://api.groq.com/openai/v1")
-reply = groq.chat.completions.create(
-    model="openai/gpt-oss-20b",
-    messages=[{"role": "user", "content": "Reply with the single word: ready"}],
-)
-print(reply.choices[0].message.content)
-
-gemini = genai.Client()
-result = gemini.models.embed_content(model="gemini-embedding-2", contents=["TechNest return policy"])
-print(len(result.embeddings[0].values), "numbers in one Gemini embedding")
+response, contexts = answer("such as the price of a TV")
+for number, chunk in enumerate(contexts, 1):
+    print(f"chunk {number}: {chunk[:70]}...")
+print()
+print(response)
